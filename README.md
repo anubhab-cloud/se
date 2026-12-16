@@ -1,26 +1,32 @@
 # SE
 
-## Overview
+A project workspace for requirements, planning and future implementation.
 
-This repository is initialized for future development and project documentation.
+**Status:** Planning stage. Project scope and technology stack are not yet finalized.
 
-## Project Status
-
-Early development — project scope and implementation are yet to be defined.
-
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/anubhab-cloud/se.git
 cd se
 ```
 
-## Roadmap
+No runtime installation is required at this stage.
 
-- [ ] Define project requirements
-- [ ] Choose the technology stack
-- [ ] Set up the project structure
-- [ ] Implement and test core features
+## Repository structure
+
+| Directory | Purpose |
+| --- | --- |
+| [docs/](docs/requirements.md) | Requirements discovery |
+| [config/](config/README.md) | Configuration conventions |
+| [tests/](tests/README.md) | Verification checklist |
+| [planning/](planning/roadmap.md) | Development milestones |
+
+## Next steps
+
+- [ ] Define and approve requirements.
+- [ ] Select the technology stack.
+- [ ] Implement and verify core features.
 
 ## Maintainer
 
