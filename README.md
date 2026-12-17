@@ -22,6 +22,13 @@ No runtime installation is required at this stage.
 | [tests/](tests/README.md) | Verification checklist |
 | [planning/](planning/roadmap.md) | Development milestones |
 
+## Planning and verification guides
+
+- [Scope canvas](docs/scope-canvas.md), [acceptance criteria](docs/acceptance-criteria.md), and [architecture decisions](docs/architecture-decisions.md)
+- [Risk register](planning/risks.md) and [milestone exit checklist](planning/milestone-exit-checklist.md)
+- [Test traceability](tests/traceability.md) and [manual smoke checklist](tests/manual-smoke.md)
+- [Environment checklist](config/environment-checklist.md) and [contributor workflow](CONTRIBUTING.md)
+
 ## Next steps
 
 - [ ] Define and approve requirements.
